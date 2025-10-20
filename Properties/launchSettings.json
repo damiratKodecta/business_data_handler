@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "business_data_handler": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7296",
+      "launchBrowser": false
+    }
+  }
+}
